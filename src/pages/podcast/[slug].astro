@@ -15,8 +15,11 @@ export async function getStaticPaths() {
 }
 const { episode } = Astro.props;
 const { articles, episodes, mapping } = await catalog();
-const workId = mapping.find((m) => m.guid === episode.guid)?.work_id;
-const article = articles.find((a) => a.data.work_id === workId);
+const relationship = mapping.find((m) => m.guid === episode.guid);
+const linkedArticles = articles.filter((a) =>
+  a.data.work_id === relationship?.work_id ||
+  relationship?.companion_work_ids?.includes(a.data.work_id)
+);
 ---
 
 <Main title={episode.title} description={episode.description.slice(0, 160)}>
@@ -68,10 +71,12 @@ const article = articles.find((a) => a.data.work_id === workId);
         </a>
       </p>
     )}
-    {article && (
+    {linkedArticles.length > 0 && (
       <section class="empty">
         <h2>閱讀對應文章</h2>
-        <a href={url(`articles/${article.data.slug}/`)}>{article.data.title} ↗</a>
+        {linkedArticles.map((article) => (
+          <p><a href={url(`articles/${article.data.slug}/`)}>{article.data.title} ↗</a></p>
+        ))}
       </section>
     )}
     <section class="empty">

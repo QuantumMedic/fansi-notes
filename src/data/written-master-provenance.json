@@ -12,5 +12,19 @@
     "sha256": "fcae9b97f0b3219c1aae7dbef9be3ea3c4e9534a1d32aac9cbd3fbd41219f70f",
     "approved_by": "江宗凡",
     "approved_at": "2026-11-25T12:58:09.809566+00:00"
+  },
+  "vocus-6b23f00dfd897800010baeee": {
+    "kind": "ig-vocus-approved-master",
+    "revision": "2026-11-22-approved-ig-vocus-master-02",
+    "sha256": "911aff408bace7bbde80ae00a94043b7f5f26ba9e3976134ff174ce31f7a398a",
+    "approved_by": "江宗凡",
+    "approved_at": "2026-12-17T14:32:01.027861+00:00"
+  },
+  "afghanistan-women-lost-names-2026": {
+    "kind": "ig-vocus-approved-master",
+    "revision": "2026-11-30-canva-author-final",
+    "sha256": "9797474c60e660ab41ff8c9b240c3f6988af9d24e5e864c3b43b26f18b3f3f40",
+    "approved_by": "江宗凡",
+    "approved_at": "2026-12-17T14:32:01.032209+00:00"
   }
 }
