@@ -24,7 +24,7 @@ if (Astro.params.slug !== article.data.slug)
   return Astro.redirect(url(`articles/${article.data.slug}/`), 301);
 const all = await catalog();
 const episodes = all.episodes.filter((e) =>
-  all.mapping.some((m) => m.guid === e.guid && m.work_id === article.data.work_id),
+  all.mapping.some((m) => m.guid === e.guid && (m.work_id === article.data.work_id || m.companion_work_ids?.includes(article.data.work_id))),
 );
 const { Content, headings } = await render(article);
 const presentation = importedListeningPresentation(article.body, episodes);

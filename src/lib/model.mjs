@@ -112,7 +112,12 @@ export const episodeSchema = z
   })
   .strict();
 export const mapSchema = z.array(
-  z.object({ guid: z.string().min(1), work_id: slugSchema, approved: z.literal(true) }).strict(),
+  z.object({
+    guid: z.string().min(1),
+    work_id: slugSchema,
+    companion_work_ids: z.array(slugSchema).optional(),
+    approved: z.literal(true),
+  }).strict(),
 );
 export function validateCatalog(articles, episodes = [], mapping = []) {
   articles = articles.map((a) => articleSchema.parse(a));
@@ -143,6 +148,10 @@ export function validateCatalog(articles, episodes = [], mapping = []) {
   for (const m of mapSchema.parse(mapping)) {
     if (mapped.has(m.guid) || !guids.has(m.guid) || !ids.has(m.work_id))
       throw Error('GUID 映射重複或找不到作品／單集');
+    const companions = m.companion_work_ids ?? [];
+    if (new Set(companions).size !== companions.length ||
+        companions.some((id) => id === m.work_id || !ids.has(id)))
+      throw Error('共用單集的文章 ID 重複或不存在');
     mapped.add(m.guid);
   }
 }
