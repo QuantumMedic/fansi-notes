@@ -33,5 +33,12 @@
     "sha256": "ac946df39ce90688602722d0b9736114e9de267589c04b0f47806e6446c18e75",
     "approved_by": "江宗凡",
     "approved_at": "2026-12-24T14:06:45.667519+00:00"
+  },
+  "vocus-6b23f49bfd897800010cadad": {
+    "kind": "ig-vocus-approved-master",
+    "revision": "2026-12-24-author-approved-public-vocus",
+    "sha256": "ee0c6d40c852e101c47b9a818b6a8522889513a3c8bccdd3dabd48e7c8912246",
+    "approved_by": "江宗凡",
+    "approved_at": "2026-12-24T14:12:28.942867+00:00"
   }
 }
