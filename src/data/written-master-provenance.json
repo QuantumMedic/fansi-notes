@@ -26,5 +26,12 @@
     "sha256": "9797474c60e660ab41ff8c9b240c3f6988af9d24e5e864c3b43b26f18b3f3f40",
     "approved_by": "江宗凡",
     "approved_at": "2026-12-17T14:32:01.032209+00:00"
+  },
+  "christmas-god-chooses-vulnerability-2026": {
+    "kind": "ig-vocus-approved-master",
+    "revision": "2026-12-24-canva-author-final",
+    "sha256": "ac946df39ce90688602722d0b9736114e9de267589c04b0f47806e6446c18e75",
+    "approved_by": "江宗凡",
+    "approved_at": "2026-12-24T14:06:45.667519+00:00"
   }
 }
