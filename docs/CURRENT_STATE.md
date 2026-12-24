@@ -1,6 +1,13 @@
 # CURRENT_STATE｜唯一目前有效網站狀態
 
-## 目前階段：正式上線／搜尋引擎索引已開放（2026-11-25）
+## 目前階段：正式上線／搜尋引擎索引已開放（2026-12-24）
+
+正式站已完成 [發布 #9](https://github.com/QuantumMedic/fansi-notes/actions/runs/51602694638)，建置 SHA `00804c054fcc278c9acffcaf5b90cfb35e4829e6`，full／index。12 月 17 日的[發布 #8](https://github.com/QuantumMedic/fansi-notes/actions/runs/50078093979)亦已成功，包含柯茵篇及阿富汗篇。
+
+### 2026-12-24 每週同步完成
+
+- [PR #35](https://github.com/QuantumMedic/fansi-notes/pull/35) 加入聖誕篇的核准母稿及單集。[PR #36](https://github.com/QuantumMedic/fansi-notes/pull/36) 加入凡思維〈全世界都在吵，最先被說服的人是誰？〉及單集，採作者此次核准的方格子公開正文。每週規則允許各平台小幅差異，以作品身分及版本授權為準。
+- 兩篇同一次發布，兩階段 Environment 審核、建置及部署成功。正式 HTTPS 核對兩篇正文頁、Podcast 互連、Instagram、凡思維分類、索引及 Sitemap。正式留言清冊已更新並實測讀取。
 
 正式網站為 [凡思筆記](https://quantummedic.github.io/fansi-notes/)，目前使用 [發布 #7](https://github.com/QuantumMedic/fansi-notes/actions/runs/45621660851) 的 full／index 版本，建置 SHA `9aad51064540a8728492953cde85ee7e9fd29c7d`。
 
